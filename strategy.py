@@ -51,29 +51,40 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-11-28"
+NVDA_NEWS_LAST_UPDATE = "2026-11-30"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "days_ahead": 1,
-        "category": "Marché IA",
-        "headline": "NVIDIA a terminé la demi-séance en hausse de 0,8 %, l'indice des semi-conducteurs a gagné 4,7 % et les principaux hyperscalers ont également progressé.",
+        "category": "Contrôles export / conformité",
+        "headline": "NVIDIA va imposer son outil Fleet Intelligence aux fournisseurs de cloud non américains et renforcer son équipe dirigeante chargée du contrôle des exportations.",
         "direction": 1,
         "risk_level": "moyen",
-        "confidence": 0.99,
+        "confidence": 0.96,
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+        "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
     },
     {
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "days_ahead": 2,
-        "category": "Taux US / dollar",
-        "headline": "Les contrats de taux intègrent presque entièrement une hausse des taux de la Réserve fédérale en décembre après une croissance américaine et une inflation supérieures aux estimations antérieures.",
+        "category": "Réglementation / gouvernance",
+        "headline": "Jensen Huang doit répondre cette semaine à des questions du Congrès sur les contrôles à l'exportation et le suivi de puces NVIDIA potentiellement détournées.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.97,
+        "confidence": 0.98,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9"
+    },
+    {
+        "date": "2026-11-30",
+        "days_ahead": 5,
+        "category": "Taux US / dollar",
+        "headline": "Le dollar s'est rapproché d'un sommet de 20 mois tandis que les marchés intègrent entièrement une hausse de 25 points de base de la Fed le 9 décembre et plus de 65 % de probabilité d'une nouvelle hausse en janvier.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+        "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -89,7 +100,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 28/11/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 30/11/2026
 # (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -103,13 +114,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 28/11/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 30/11/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-11-28"
+NVDA_FALLBACK_PRICE_ASOF = "2026-11-30"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 8.00, "2R90S": 7.99, "2R87S": 7.98, "2R86S": 7.94,
-    "2R88S": 7.99, "5S05S": 6.73, "1U26S": 5.76,
+    "2R89S": 8.17, "2R90S": 8.13, "2R87S": 8.15, "2R86S": 8.13,
+    "2R88S": 8.17, "5S05S": 6.80, "1U26S": 5.84,
 }
 
 FEATURES = [
