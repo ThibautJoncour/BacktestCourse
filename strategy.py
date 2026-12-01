@@ -51,40 +51,62 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-11-30"
+NVDA_NEWS_LAST_UPDATE = "2026-12-01"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "days_ahead": 1,
-        "category": "Contrôles export / conformité",
-        "headline": "NVIDIA va imposer son outil Fleet Intelligence aux fournisseurs de cloud non américains et renforcer son équipe dirigeante chargée du contrôle des exportations.",
-        "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.96,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
-    },
-    {
-        "date": "2026-11-30",
-        "days_ahead": 2,
-        "category": "Réglementation / gouvernance",
-        "headline": "Jensen Huang doit répondre cette semaine à des questions du Congrès sur les contrôles à l'exportation et le suivi de puces NVIDIA potentiellement détournées.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9"
-    },
-    {
-        "date": "2026-11-30",
-        "days_ahead": 5,
-        "category": "Taux US / dollar",
-        "headline": "Le dollar s'est rapproché d'un sommet de 20 mois tandis que les marchés intègrent entièrement une hausse de 25 points de base de la Fed le 9 décembre et plus de 65 % de probabilité d'une nouvelle hausse en janvier.",
+        "category": "Contrôles export / Chine",
+        "headline": "Des documents internes de Megaspeed examinés par Reuters font état de 13,3 milliards de dollars de contrats portant sur du matériel NVIDIA soumis aux contrôles américains à l'exportation vers la Chine.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
+        "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+    },
+    {
+        "date": "2026-12-01",
+        "days_ahead": 1,
+        "category": "Réglementation / gouvernance",
+        "headline": "Jensen Huang doit répondre à huis clos aux commissions de la Chambre sur la Chine et les affaires étrangères, avant une audition publique au Sénat le 3 décembre.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/"
+    },
+    {
+        "date": "2026-12-01",
+        "days_ahead": 2,
+        "category": "Produits / écosystème",
+        "headline": "NVIDIA a annoncé de nouvelles plateformes et collaborations américaines dans l'énergie, la robotique, les télécommunications, la santé et le calcul quantique.",
+        "direction": 1,
+        "risk_level": "moyen",
+        "confidence": 0.98,
+        "source": "NVIDIA Newsroom",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research"
+    },
+    {
+        "date": "2026-12-01",
+        "days_ahead": 1,
+        "category": "Marché IA",
+        "headline": "L'action NVIDIA progressait de 4,5 % avant l'ouverture américaine après une hausse de 2,7 % de l'indice Philadelphia Semiconductor lors de la séance précédente.",
+        "direction": 1,
+        "risk_level": "moyen",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+    },
+    {
+        "date": "2026-12-01",
+        "days_ahead": 5,
+        "category": "Taux US / dollar",
+        "headline": "Les marchés considèrent une hausse de taux de la Fed le 9 décembre comme certaine, tandis que le rendement du Treasury à 10 ans a atteint 5 %.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
