@@ -51,62 +51,62 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-01"
+NVDA_NEWS_LAST_UPDATE = "2026-12-02"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "days_ahead": 1,
         "category": "Contrôles export / Chine",
-        "headline": "Des documents internes de Megaspeed examinés par Reuters font état de 13,3 milliards de dollars de contrats portant sur du matériel NVIDIA soumis aux contrôles américains à l'exportation vers la Chine.",
+        "headline": "Tencent, Alibaba et ByteDance réaffectent une partie de leurs budgets 2027 prévus pour les puces et services de calcul NVIDIA vers des solutions chinoises après le durcissement des contrôles américains.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+        "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
     },
     {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "days_ahead": 1,
-        "category": "Réglementation / gouvernance",
-        "headline": "Jensen Huang doit répondre à huis clos aux commissions de la Chambre sur la Chine et les affaires étrangères, avant une audition publique au Sénat le 3 décembre.",
+        "category": "Réglementation / conformité",
+        "headline": "NVIDIA a indiqué au gouvernement américain qu'elle coopérerait pleinement aux enquêtes sur une éventuelle diversion de ses puces vers la Chine, selon le secrétaire d'État Marco Rubio.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/"
+        "url": "https://www.reuters.com/world/china/nvidia-has-told-us-government-it-will-cooperate-with-investigations-rubio-says-2026-12-02/"
     },
     {
         "date": "2026-12-01",
-        "days_ahead": 2,
-        "category": "Produits / écosystème",
-        "headline": "NVIDIA a annoncé de nouvelles plateformes et collaborations américaines dans l'énergie, la robotique, les télécommunications, la santé et le calcul quantique.",
+        "days_ahead": 3,
+        "category": "Demande IA / guidance",
+        "headline": "La directrice financière Colette Kress a confirmé les plans de croissance de NVIDIA, une demande toujours supérieure à l'offre et l'absence de pic attendu des dépenses IA des grandes plateformes en 2027 ou 2028.",
         "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.98,
-        "source": "NVIDIA Newsroom",
-        "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research"
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
     },
     {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "days_ahead": 1,
         "category": "Marché IA",
-        "headline": "L'action NVIDIA progressait de 4,5 % avant l'ouverture américaine après une hausse de 2,7 % de l'indice Philadelphia Semiconductor lors de la séance précédente.",
-        "direction": 1,
+        "headline": "NVIDIA reculait de 3,4 % en début de séance américaine après les critiques du Congrès visant les réponses de Jensen Huang sur les exportations de puces vers la Chine.",
+        "direction": -1,
         "risk_level": "moyen",
         "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
     },
     {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "days_ahead": 5,
         "category": "Taux US / dollar",
-        "headline": "Les marchés considèrent une hausse de taux de la Fed le 9 décembre comme certaine, tandis que le rendement du Treasury à 10 ans a atteint 5 %.",
+        "headline": "Le dollar se maintient près d'un sommet de 21 mois, une hausse de 25 points de base de la Fed est largement intégrée et le rendement du Treasury à 10 ans a atteint 5,076 %.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+        "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
