@@ -51,62 +51,62 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-02"
+NVDA_NEWS_LAST_UPDATE = "2026-12-03"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "days_ahead": 1,
         "category": "Contrôles export / Chine",
-        "headline": "Tencent, Alibaba et ByteDance réaffectent une partie de leurs budgets 2027 prévus pour les puces et services de calcul NVIDIA vers des solutions chinoises après le durcissement des contrôles américains.",
+        "headline": "Le directeur juridique de NVIDIA a indiqué qu'Alibaba, ByteDance et potentiellement Tencent et Baidu avaient contribué aux retours transmis au gouvernement américain sur les conditions de vente de puces IA à la Chine.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
     },
     {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "days_ahead": 1,
-        "category": "Réglementation / conformité",
-        "headline": "NVIDIA a indiqué au gouvernement américain qu'elle coopérerait pleinement aux enquêtes sur une éventuelle diversion de ses puces vers la Chine, selon le secrétaire d'État Marco Rubio.",
+        "category": "Réglementation / gouvernance",
+        "headline": "Le directeur juridique de NVIDIA a contredit plusieurs réponses de Jensen Huang devant les commissions de la Chambre, selon des parlementaires, alors que l'enquête du Congrès s'élargit.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/nvidia-has-told-us-government-it-will-cooperate-with-investigations-rubio-says-2026-12-02/"
-    },
-    {
-        "date": "2026-12-01",
-        "days_ahead": 3,
-        "category": "Demande IA / guidance",
-        "headline": "La directrice financière Colette Kress a confirmé les plans de croissance de NVIDIA, une demande toujours supérieure à l'offre et l'absence de pic attendu des dépenses IA des grandes plateformes en 2027 ou 2028.",
-        "direction": 1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
-    },
-    {
-        "date": "2026-12-02",
-        "days_ahead": 1,
-        "category": "Marché IA",
-        "headline": "NVIDIA reculait de 3,4 % en début de séance américaine après les critiques du Congrès visant les réponses de Jensen Huang sur les exportations de puces vers la Chine.",
-        "direction": -1,
-        "risk_level": "moyen",
         "confidence": 0.99,
         "source": "Associated Press",
-        "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+        "url": "https://apnews.com/article/8772e75cc4e79ade3701c82ce4a9f697"
+    },
+    {
+        "date": "2026-12-03",
+        "days_ahead": 2,
+        "category": "Chine / antitrust",
+        "headline": "NVIDIA aurait accepté de ne pas transférer certaines technologies critiques aux États-Unis pour obtenir en 2020 l'autorisation chinoise de racheter Mellanox, selon le président de la commission de la Chambre sur la Chine.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.96,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
     },
     {
         "date": "2026-12-02",
+        "days_ahead": 3,
+        "category": "Produits / écosystème",
+        "headline": "À GTC Washington, NVIDIA a présenté notamment la plateforme spatiale Kyber Galaxy, l'infrastructure DSX POD et de nouveaux systèmes de sécurité et de supervision pour les agents IA.",
+        "direction": 1,
+        "risk_level": "moyen",
+        "confidence": 0.97,
+        "source": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+    },
+    {
+        "date": "2026-12-03",
         "days_ahead": 5,
         "category": "Taux US / dollar",
-        "headline": "Le dollar se maintient près d'un sommet de 21 mois, une hausse de 25 points de base de la Fed est largement intégrée et le rendement du Treasury à 10 ans a atteint 5,076 %.",
+        "headline": "Le dollar a atteint un plus haut de 21 mois et les marchés intègrent entièrement une hausse de 25 points de base de la Fed la semaine prochaine, avec environ 9 % de probabilité d'une hausse de 50 points de base.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214"
+        "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
