@@ -131,8 +131,8 @@ NVDA_FALLBACK_PRODUCTS = [
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
 NVDA_FALLBACK_PRICE_ASOF = "2026-12-04"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 7.11, "2R90S": 7.12, "2R87S": 7.09, "2R86S": 7.07,
-    "2R88S": 7.09, "5S05S": 5.69, "1U26S": 4.77, "692ZS": 0.00,
+    "2R89S": 7.06, "2R90S": 7.05, "2R87S": 7.02, "2R86S": 7.02,
+    "2R88S": 7.03, "5S05S": 5.65, "1U26S": 4.71, "692ZS": 0.00,
 }
 
 FEATURES = [
