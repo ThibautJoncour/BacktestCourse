@@ -51,62 +51,51 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-03"
+NVDA_NEWS_LAST_UPDATE = "2026-12-04"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "days_ahead": 1,
-        "category": "Contrôles export / Chine",
-        "headline": "Le directeur juridique de NVIDIA a indiqué qu'Alibaba, ByteDance et potentiellement Tencent et Baidu avaient contribué aux retours transmis au gouvernement américain sur les conditions de vente de puces IA à la Chine.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
-    },
-    {
-        "date": "2026-12-03",
-        "days_ahead": 1,
-        "category": "Réglementation / gouvernance",
-        "headline": "Le directeur juridique de NVIDIA a contredit plusieurs réponses de Jensen Huang devant les commissions de la Chambre, selon des parlementaires, alors que l'enquête du Congrès s'élargit.",
+        "category": "Marché IA",
+        "headline": "NVIDIA a reculé de 6,7 % en début de séance et pesé le plus lourdement sur le S&P 500, dans un repli généralisé des valeurs IA alimenté par les doutes sur la rentabilité des investissements du secteur.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Associated Press",
-        "url": "https://apnews.com/article/8772e75cc4e79ade3701c82ce4a9f697"
+        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
     },
     {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "days_ahead": 2,
-        "category": "Chine / antitrust",
-        "headline": "NVIDIA aurait accepté de ne pas transférer certaines technologies critiques aux États-Unis pour obtenir en 2020 l'autorisation chinoise de racheter Mellanox, selon le président de la commission de la Chambre sur la Chine.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.96,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
-    },
-    {
-        "date": "2026-12-02",
-        "days_ahead": 3,
-        "category": "Produits / écosystème",
-        "headline": "À GTC Washington, NVIDIA a présenté notamment la plateforme spatiale Kyber Galaxy, l'infrastructure DSX POD et de nouveaux systèmes de sécurité et de supervision pour les agents IA.",
-        "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.97,
-        "source": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
-    },
-    {
-        "date": "2026-12-03",
-        "days_ahead": 5,
-        "category": "Taux US / dollar",
-        "headline": "Le dollar a atteint un plus haut de 21 mois et les marchés intègrent entièrement une hausse de 25 points de base de la Fed la semaine prochaine, avec environ 9 % de probabilité d'une hausse de 50 points de base.",
+        "category": "Réglementation / gouvernance",
+        "headline": "Après une audition hostile de Jensen Huang, des sénateurs républicains et démocrates ont envisagé de citer le conseil d'administration de NVIDIA, tandis que plusieurs projets de durcissement des contrôles à l'exportation bénéficient d'un soutien bipartisan.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/nvidia-jensen-huang-future-ai-5ef290618ce0d23bce28ceac640e6f44"
+    },
+    {
+        "date": "2026-12-04",
+        "days_ahead": 3,
+        "category": "Taux US",
+        "headline": "L'emploi non agricole américain a diminué de 6 000 postes en novembre contre 90 000 créations attendues, faisant refluer le rendement du Treasury à dix ans de 5,07 % à 5,03 % après la publication.",
+        "direction": 1,
+        "risk_level": "moyen",
+        "confidence": 0.98,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+    },
+    {
+        "date": "2026-12-04",
+        "days_ahead": 5,
+        "category": "TSMC / chaîne d'approvisionnement",
+        "headline": "TSMC lance la cinquième phase de son campus d'Arizona dans le cadre de 265 milliards de dollars d'investissements américains, avec des capacités destinées notamment à NVIDIA.",
+        "direction": 1,
+        "risk_level": "moyen",
+        "confidence": 0.97,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -122,8 +111,8 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 30/11/2026
-# (7 produits).
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 04/12/2026
+# (8 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
 NVDA_FALLBACK_PRODUCTS = [
@@ -134,15 +123,16 @@ NVDA_FALLBACK_PRODUCTS = [
     ('2R88S', 'DE000FE6NXS2', 120, 300, '2026-12-18'),
     ('5S05S', 'DE000FG1E5G1', 120, 260, '2027-01-15'),
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
+    ('692ZS', 'DE000FH1MM08', 140, 200, '2027-03-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 30/11/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 04/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-11-30"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-04"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 8.17, "2R90S": 8.13, "2R87S": 8.15, "2R86S": 8.13,
-    "2R88S": 8.17, "5S05S": 6.80, "1U26S": 5.84,
+    "2R89S": 7.11, "2R90S": 7.12, "2R87S": 7.09, "2R86S": 7.07,
+    "2R88S": 7.09, "5S05S": 5.69, "1U26S": 4.77, "692ZS": 0.00,
 }
 
 FEATURES = [
