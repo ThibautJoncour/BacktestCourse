@@ -51,51 +51,18 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-04"
+NVDA_NEWS_LAST_UPDATE = "2026-12-05"
 NVDA_NEWS_EVENTS = [
     {
         "date": "2026-12-04",
         "days_ahead": 1,
-        "category": "Marché IA",
-        "headline": "NVIDIA a reculé de 6,7 % en début de séance et pesé le plus lourdement sur le S&P 500, dans un repli généralisé des valeurs IA alimenté par les doutes sur la rentabilité des investissements du secteur.",
+        "category": "Résultats / gouvernance",
+        "headline": "NVIDIA a reporté le dépôt de son rapport trimestriel 10-Q après avoir identifié des faiblesses significatives de contrôle interne et lancé des réexamens liés aux relations de dirigeants et à certains envois de produits contrôlés à Taïwan.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
-    },
-    {
-        "date": "2026-12-04",
-        "days_ahead": 2,
-        "category": "Réglementation / gouvernance",
-        "headline": "Après une audition hostile de Jensen Huang, des sénateurs républicains et démocrates ont envisagé de citer le conseil d'administration de NVIDIA, tandis que plusieurs projets de durcissement des contrôles à l'exportation bénéficient d'un soutien bipartisan.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/nvidia-jensen-huang-future-ai-5ef290618ce0d23bce28ceac640e6f44"
-    },
-    {
-        "date": "2026-12-04",
-        "days_ahead": 3,
-        "category": "Taux US",
-        "headline": "L'emploi non agricole américain a diminué de 6 000 postes en novembre contre 90 000 créations attendues, faisant refluer le rendement du Treasury à dix ans de 5,07 % à 5,03 % après la publication.",
-        "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.98,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
-    },
-    {
-        "date": "2026-12-04",
-        "days_ahead": 5,
-        "category": "TSMC / chaîne d'approvisionnement",
-        "headline": "TSMC lance la cinquième phase de son campus d'Arizona dans le cadre de 265 milliards de dollars d'investissements américains, avec des capacités destinées notamment à NVIDIA.",
-        "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.97,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06"
+        "confidence": 1.0,
+        "source": "SEC / NVIDIA",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -111,8 +78,8 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 04/12/2026
-# (8 produits).
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 05/12/2026
+# (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
 NVDA_FALLBACK_PRODUCTS = [
@@ -123,16 +90,15 @@ NVDA_FALLBACK_PRODUCTS = [
     ('2R88S', 'DE000FE6NXS2', 120, 300, '2026-12-18'),
     ('5S05S', 'DE000FG1E5G1', 120, 260, '2027-01-15'),
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
-    ('692ZS', 'DE000FH1MM08', 140, 200, '2027-03-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 04/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 05/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-04"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-05"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 7.06, "2R90S": 7.05, "2R87S": 7.02, "2R86S": 7.02,
-    "2R88S": 7.03, "5S05S": 5.65, "1U26S": 4.71, "692ZS": 0.00,
+    "2R89S": 7.33, "2R90S": 7.32, "2R87S": 7.31, "2R86S": 7.30,
+    "2R88S": 7.35, "5S05S": 5.82, "1U26S": 4.81,
 }
 
 FEATURES = [
