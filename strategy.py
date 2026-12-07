@@ -51,18 +51,40 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-05"
+NVDA_NEWS_LAST_UPDATE = "2026-12-07"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-04",
+        "date": "2026-12-06",
         "days_ahead": 1,
-        "category": "Résultats / gouvernance",
-        "headline": "NVIDIA a reporté le dépôt de son rapport trimestriel 10-Q après avoir identifié des faiblesses significatives de contrôle interne et lancé des réexamens liés aux relations de dirigeants et à certains envois de produits contrôlés à Taïwan.",
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Taïwan coopère avec les autorités américaines sur de possibles transbordements illégaux de serveurs IA vers la Chine, tandis que NVIDIA réévalue certains envois de produits contrôlés à Taïwan.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 1.0,
-        "source": "SEC / NVIDIA",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/"
+    },
+    {
+        "date": "2026-12-07",
+        "days_ahead": 2,
+        "category": "Résultats / gouvernance",
+        "headline": "NVIDIA doit déposer son rapport 10-Q d'ici mercredi après son retard lié à des faiblesses de contrôle interne, et Jensen Huang doit témoigner jeudi à huis clos devant la commission du renseignement de la Chambre.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+    },
+    {
+        "date": "2026-12-07",
+        "days_ahead": 2,
+        "category": "Taux US / dollar",
+        "headline": "La Réserve fédérale est largement attendue sur une hausse de taux de 25 points de base mercredi, tandis que le dollar reste proche d'un plus haut d'environ 21 mois.",
+        "direction": -1,
+        "risk_level": "moyen",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -92,13 +114,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 05/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 07/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-05"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-07"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 7.33, "2R90S": 7.32, "2R87S": 7.31, "2R86S": 7.30,
-    "2R88S": 7.35, "5S05S": 5.82, "1U26S": 4.81,
+    "2R89S": 5.00, "2R90S": 5.01, "2R87S": 5.02, "2R86S": 4.97,
+    "2R88S": 5.01, "5S05S": 3.59, "1U26S": 2.80,
 }
 
 FEATURES = [
