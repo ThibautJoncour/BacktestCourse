@@ -51,7 +51,7 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-07"
+NVDA_NEWS_LAST_UPDATE = "2026-12-08"
 NVDA_NEWS_EVENTS = [
     {
         "date": "2026-12-06",
@@ -76,15 +76,26 @@ NVDA_NEWS_EVENTS = [
         "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
     },
     {
-        "date": "2026-12-07",
-        "days_ahead": 2,
+        "date": "2026-12-08",
+        "days_ahead": 1,
+        "category": "Marché IA",
+        "headline": "NVIDIA a rebondi de 0,5 % en début de séance après une baisse de 5,7 % la veille, dans un redressement plus large des valeurs liées à l'intelligence artificielle.",
+        "direction": 1,
+        "risk_level": "moyen",
+        "confidence": 0.99,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+    },
+    {
+        "date": "2026-12-08",
+        "days_ahead": 1,
         "category": "Taux US / dollar",
-        "headline": "La Réserve fédérale est largement attendue sur une hausse de taux de 25 points de base mercredi, tandis que le dollar reste proche d'un plus haut d'environ 21 mois.",
+        "headline": "La Réserve fédérale a commencé sa réunion de deux jours, les marchés anticipant largement une hausse des taux face à une inflation toujours supérieure à 3 %.",
         "direction": -1,
         "risk_level": "moyen",
         "confidence": 0.98,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -114,13 +125,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 07/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 08/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-07"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-08"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 5.00, "2R90S": 5.01, "2R87S": 5.02, "2R86S": 4.97,
-    "2R88S": 5.01, "5S05S": 3.59, "1U26S": 2.80,
+    "2R89S": 5.55, "2R90S": 5.54, "2R87S": 5.43, "2R86S": 5.45,
+    "2R88S": 5.42, "5S05S": 3.83, "1U26S": 2.96,
 }
 
 FEATURES = [
