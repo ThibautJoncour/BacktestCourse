@@ -51,51 +51,62 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-08"
+NVDA_NEWS_LAST_UPDATE = "2026-12-09"
 NVDA_NEWS_EVENTS = [
-    {
-        "date": "2026-12-06",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Taïwan coopère avec les autorités américaines sur de possibles transbordements illégaux de serveurs IA vers la Chine, tandis que NVIDIA réévalue certains envois de produits contrôlés à Taïwan.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/"
-    },
-    {
-        "date": "2026-12-07",
-        "days_ahead": 2,
-        "category": "Résultats / gouvernance",
-        "headline": "NVIDIA doit déposer son rapport 10-Q d'ici mercredi après son retard lié à des faiblesses de contrôle interne, et Jensen Huang doit témoigner jeudi à huis clos devant la commission du renseignement de la Chambre.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/"
-    },
     {
         "date": "2026-12-08",
         "days_ahead": 1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Le ministère américain de la Justice a dévoilé un acte d'accusation alléguant un complot visant à détourner vers la Chine des serveurs intégrant des GPU NVIDIA, notamment pour Megaspeed et des clients liés à l'armée chinoise.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "U.S. Department of Justice",
+        "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    },
+    {
+        "date": "2026-12-08",
+        "days_ahead": 2,
+        "category": "Gouvernance / réglementation",
+        "headline": "Un témoignage au Congrès publié par l'Associated Press indique que NVIDIA avait accepté des conditions non publiques avec les régulateurs chinois pour obtenir l'approbation de l'acquisition de Mellanox; des élus disent encore examiner ses contrôles à l'exportation.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.97,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f"
+    },
+    {
+        "date": "2026-12-09",
+        "days_ahead": 1,
+        "category": "Résultats / gouvernance",
+        "headline": "NVIDIA n'avait toujours pas déposé son rapport trimestriel détaillé au début de la séance; le dépôt a été retardé en raison de faiblesses significatives du contrôle interne.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+    },
+    {
+        "date": "2026-12-09",
+        "days_ahead": 1,
         "category": "Marché IA",
-        "headline": "NVIDIA a rebondi de 0,5 % en début de séance après une baisse de 5,7 % la veille, dans un redressement plus large des valeurs liées à l'intelligence artificielle.",
+        "headline": "NVIDIA gagnait 0,7 % en début de séance américaine malgré des valeurs liées à l'IA mitigées.",
         "direction": 1,
         "risk_level": "moyen",
         "confidence": 0.99,
         "source": "Associated Press",
-        "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
     },
     {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "days_ahead": 1,
         "category": "Taux US / dollar",
-        "headline": "La Réserve fédérale a commencé sa réunion de deux jours, les marchés anticipant largement une hausse des taux face à une inflation toujours supérieure à 3 %.",
+        "headline": "La Réserve fédérale doit rendre sa décision à 14 h heure de New York; le consensus cité par l'Associated Press anticipe une hausse de 25 points de base et les investisseurs attendent les indications pour 2027.",
         "direction": -1,
         "risk_level": "moyen",
-        "confidence": 0.98,
+        "confidence": 0.99,
         "source": "Associated Press",
-        "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -111,7 +122,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 05/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 09/12/2026
 # (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -125,13 +136,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 08/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 09/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-08"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-09"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 5.55, "2R90S": 5.54, "2R87S": 5.43, "2R86S": 5.45,
-    "2R88S": 5.42, "5S05S": 3.83, "1U26S": 2.96,
+    "2R89S": 5.97, "2R90S": 5.97, "2R87S": 5.96, "2R86S": 5.96,
+    "2R88S": 5.96, "5S05S": 4.08, "1U26S": 3.15,
 }
 
 FEATURES = [
