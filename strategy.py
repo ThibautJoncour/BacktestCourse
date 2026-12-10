@@ -51,62 +51,73 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-09"
+NVDA_NEWS_LAST_UPDATE = "2026-12-10"
 NVDA_NEWS_EVENTS = [
-    {
-        "date": "2026-12-08",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Le ministère américain de la Justice a dévoilé un acte d'accusation alléguant un complot visant à détourner vers la Chine des serveurs intégrant des GPU NVIDIA, notamment pour Megaspeed et des clients liés à l'armée chinoise.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "U.S. Department of Justice",
-        "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
-    },
-    {
-        "date": "2026-12-08",
-        "days_ahead": 2,
-        "category": "Gouvernance / réglementation",
-        "headline": "Un témoignage au Congrès publié par l'Associated Press indique que NVIDIA avait accepté des conditions non publiques avec les régulateurs chinois pour obtenir l'approbation de l'acquisition de Mellanox; des élus disent encore examiner ses contrôles à l'exportation.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.97,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f"
-    },
     {
         "date": "2026-12-09",
         "days_ahead": 1,
         "category": "Résultats / gouvernance",
-        "headline": "NVIDIA n'avait toujours pas déposé son rapport trimestriel détaillé au début de la séance; le dépôt a été retardé en raison de faiblesses significatives du contrôle interne.",
+        "headline": "NVIDIA a déposé son rapport 10-Q retardé; la direction y conclut que ses contrôles de publication étaient inefficaces et indique que d'éventuelles amendes liées à certaines livraisons contrôlées à Taïwan pourraient être significatives.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+        "source": "NVIDIA / SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     },
     {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "days_ahead": 1,
-        "category": "Marché IA",
-        "headline": "NVIDIA gagnait 0,7 % en début de séance américaine malgré des valeurs liées à l'IA mitigées.",
-        "direction": 1,
-        "risk_level": "moyen",
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Jensen Huang doit être entendu à huis clos par la commission du renseignement de la Chambre, qui approfondit son examen des risques de sécurité nationale et des contrôles à l'exportation de NVIDIA.",
+        "direction": -1,
+        "risk_level": "élevé",
         "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"
     },
     {
         "date": "2026-12-09",
-        "days_ahead": 1,
+        "days_ahead": 3,
         "category": "Taux US / dollar",
-        "headline": "La Réserve fédérale doit rendre sa décision à 14 h heure de New York; le consensus cité par l'Associated Press anticipe une hausse de 25 points de base et les investisseurs attendent les indications pour 2027.",
+        "headline": "La Réserve fédérale a relevé de 25 points de base sa fourchette cible des fed funds, à 4,00 %-4,25 %, en indiquant que l'inflation restait élevée.",
         "direction": -1,
         "risk_level": "moyen",
         "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+        "date": "2026-12-10",
+        "days_ahead": 2,
+        "category": "Taux US / dollar",
+        "headline": "L'indice américain des prix à la consommation a reculé de 0,1 % en novembre, mais reste en hausse de 3,7 % sur un an; l'indice hors alimentation et énergie progresse de 2,9 % sur un an.",
+        "direction": -1,
+        "risk_level": "moyen",
+        "confidence": 0.98,
+        "source": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/pdf/cpi.pdf"
+    },
+    {
+        "date": "2026-12-09",
+        "days_ahead": 3,
+        "category": "Concurrence",
+        "headline": "Broadcom a annoncé 22,3 milliards de dollars de chiffre d'affaires trimestriel dans les semi-conducteurs IA, en hausse de 245 % sur un an, et prévoit 26 milliards de dollars au trimestre suivant.",
+        "direction": -1,
+        "risk_level": "moyen",
+        "confidence": 0.99,
+        "source": "Broadcom",
+        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+        "date": "2026-12-10",
+        "days_ahead": 3,
+        "category": "Énergie / data centers",
+        "headline": "Nscale, soutenu par NVIDIA, suspend temporairement la construction de son campus IA Monarch en Virginie-Occidentale faute de financement sécurisé; le projet fait partie d'un accord de calcul de 45 milliards de dollars avec Anthropic.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -122,7 +133,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 09/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 10/12/2026
 # (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -136,13 +147,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 09/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 10/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-09"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-10"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 5.97, "2R90S": 5.97, "2R87S": 5.96, "2R86S": 5.96,
-    "2R88S": 5.96, "5S05S": 4.08, "1U26S": 3.15,
+    "2R89S": 0.00, "2R90S": 0.00, "2R87S": 0.00, "2R86S": 0.00,
+    "2R88S": 0.00, "5S05S": 3.72, "1U26S": 2.78,
 }
 
 FEATURES = [
