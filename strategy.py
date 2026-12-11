@@ -51,73 +51,73 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-10"
+NVDA_NEWS_LAST_UPDATE = "2026-12-11"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "days_ahead": 1,
         "category": "Résultats / gouvernance",
-        "headline": "NVIDIA a déposé son rapport 10-Q retardé; la direction y conclut que ses contrôles de publication étaient inefficaces et indique que d'éventuelles amendes liées à certaines livraisons contrôlées à Taïwan pourraient être significatives.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "NVIDIA / SEC",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        "headline": "Le dépôt 10-Q retardé de NVIDIA ne contient aucun retraitement des comptes publiés, ce qui lève un risque immédiat, même si les enquêtes et faiblesses de contrôle interne restent ouvertes.",
+        "direction": +1,
+        "risk_level": "moyen",
+        "confidence": 0.96,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/nvidia-filing-calms-investor-fears-over-restatement-worries-linger-2026-12-10/"
     },
     {
         "date": "2026-12-10",
         "days_ahead": 1,
         "category": "Contrôles à l'exportation / Chine",
-        "headline": "Jensen Huang doit être entendu à huis clos par la commission du renseignement de la Chambre, qui approfondit son examen des risques de sécurité nationale et des contrôles à l'exportation de NVIDIA.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"
-    },
-    {
-        "date": "2026-12-09",
-        "days_ahead": 3,
-        "category": "Taux US / dollar",
-        "headline": "La Réserve fédérale a relevé de 25 points de base sa fourchette cible des fed funds, à 4,00 %-4,25 %, en indiquant que l'inflation restait élevée.",
-        "direction": -1,
+        "headline": "NVIDIA prévoit de conserver la propriété des systèmes Vera Rubin livrés aux fournisseurs cloud régionaux, d'effectuer des inspections physiques et d'exiger la divulgation des utilisateurs finaux afin de limiter les détournements.",
+        "direction": +1,
         "risk_level": "moyen",
         "confidence": 0.99,
-        "source": "Federal Reserve",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        "source": "Déclaration de Jensen Huang au Congrès",
+        "url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
     },
     {
         "date": "2026-12-10",
+        "days_ahead": 1,
+        "category": "Réglementation / gouvernance",
+        "headline": "Après l'audition classifiée, le président de la commission du renseignement de la Chambre s'est dit déçu que Jensen Huang n'ait pas répondu à certaines questions et a annoncé l'évaluation de prochaines mesures.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "U.S. House Intelligence Committee",
+        "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+    },
+    {
+        "date": "2026-12-11",
         "days_ahead": 2,
-        "category": "Taux US / dollar",
-        "headline": "L'indice américain des prix à la consommation a reculé de 0,1 % en novembre, mais reste en hausse de 3,7 % sur un an; l'indice hors alimentation et énergie progresse de 2,9 % sur un an.",
-        "direction": -1,
-        "risk_level": "moyen",
-        "confidence": 0.98,
-        "source": "U.S. Bureau of Labor Statistics",
-        "url": "https://www.bls.gov/news.release/pdf/cpi.pdf"
-    },
-    {
-        "date": "2026-12-09",
-        "days_ahead": 3,
-        "category": "Concurrence",
-        "headline": "Broadcom a annoncé 22,3 milliards de dollars de chiffre d'affaires trimestriel dans les semi-conducteurs IA, en hausse de 245 % sur un an, et prévoit 26 milliards de dollars au trimestre suivant.",
-        "direction": -1,
-        "risk_level": "moyen",
-        "confidence": 0.99,
-        "source": "Broadcom",
-        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
-    },
-    {
-        "date": "2026-12-10",
-        "days_ahead": 3,
-        "category": "Énergie / data centers",
-        "headline": "Nscale, soutenu par NVIDIA, suspend temporairement la construction de son campus IA Monarch en Virginie-Occidentale faute de financement sécurisé; le projet fait partie d'un accord de calcul de 45 milliards de dollars avec Anthropic.",
+        "category": "Dépenses IA / financement",
+        "headline": "Les doutes sur le financement de l'infrastructure IA ont provoqué une forte aversion au risque; NVIDIA a perdu 5,5 % jeudi et les grands indices américains environ 3 %, avant un rebond partiel des contrats à terme vendredi.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.98,
+        "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+    },
+    {
+        "date": "2026-12-11",
+        "days_ahead": 3,
+        "category": "Taux US / dollar",
+        "headline": "Le dollar a atteint jeudi un plus haut de 21 mois après le signal de nouvelles hausses de taux américaines; ce durcissement des conditions financières pèse sur les valeurs technologiques de longue duration.",
+        "direction": -1,
+        "risk_level": "moyen",
+        "confidence": 0.97,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/"
+    },
+    {
+        "date": "2026-12-11",
+        "days_ahead": 4,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Le secrétaire américain au Commerce Howard Lutnick doit témoigner le 17 décembre devant le Sénat sur les contrôles à l'exportation, avec une attention particulière attendue sur les activités chinoises de NVIDIA.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.96,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/"
     },
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -133,7 +133,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 10/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 11/12/2026
 # (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -147,13 +147,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 10/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 11/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-10"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-11"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 0.00, "2R90S": 0.00, "2R87S": 0.00, "2R86S": 0.00,
-    "2R88S": 0.00, "5S05S": 3.72, "1U26S": 2.78,
+    "2R89S": 4.03, "2R90S": 4.03, "2R87S": 4.03, "2R86S": 4.03,
+    "2R88S": 4.05, "5S05S": 2.11, "1U26S": 1.48,
 }
 
 FEATURES = [
