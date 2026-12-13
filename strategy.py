@@ -51,8 +51,19 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-12"
+NVDA_NEWS_LAST_UPDATE = "2026-12-13"
 NVDA_NEWS_EVENTS = [
+    {
+        "date": "2026-12-13",
+        "days_ahead": 2,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Reuters place les nouvelles restrictions américaines sur l'accès chinois aux puces NVIDIA et les contre-mesures promises par Pékin parmi les enjeux du sommet du G20 et du dîner Trump-Xi prévu mardi.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
+    },
     {
         "date": "2026-12-11",
         "days_ahead": 2,
@@ -111,7 +122,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 12/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 13/12/2026
 # (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -125,13 +136,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 12/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 13/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-12"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-13"
 NVDA_FALLBACK_MARKET_PRICES = {
     "2R89S": 5.49, "2R90S": 5.49, "2R87S": 5.51, "2R86S": 5.53,
-    "2R88S": 5.48, "5S05S": 2.98, "1U26S": 2.15,
+    "2R88S": 5.48, "5S05S": 2.98, "1U26S": 2.14,
 }
 
 FEATURES = [
