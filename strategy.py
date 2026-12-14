@@ -51,8 +51,41 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-13"
+NVDA_NEWS_LAST_UPDATE = "2026-12-14"
 NVDA_NEWS_EVENTS = [
+    {
+        "date": "2026-12-14",
+        "days_ahead": 3,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Le comité bancaire du Sénat américain programme cette semaine une audition publique du secrétaire au Commerce Howard Lutnick consacrée à la supervision des contrôles américains à l'exportation.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+        "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    },
+    {
+        "date": "2026-12-14",
+        "days_ahead": 3,
+        "category": "Dépenses IA / financement",
+        "headline": "Reuters estime que les hyperscalers ne montrent pas encore de ralentissement, mais relève des difficultés de financement et des retards opérationnels chez les acteurs plus petits de l'infrastructure IA liés à NVIDIA.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.97,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/"
+    },
+    {
+        "date": "2026-12-14",
+        "days_ahead": 5,
+        "category": "Dépenses IA / data centers",
+        "headline": "Omantel dirigera un consortium prévoyant plus de 1,5 milliard de dollars pour un data center de 150 MW à Oman conçu pour les puces Vera Rubin de NVIDIA, sous réserve d'une licence d'exportation américaine.",
+        "direction": +1,
+        "risk_level": "moyen",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/"
+    },
     {
         "date": "2026-12-13",
         "days_ahead": 2,
@@ -122,7 +155,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 13/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 14/12/2026
 # (7 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -136,13 +169,13 @@ NVDA_FALLBACK_PRODUCTS = [
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 13/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 14/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-13"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-14"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 5.49, "2R90S": 5.49, "2R87S": 5.51, "2R86S": 5.53,
-    "2R88S": 5.48, "5S05S": 2.98, "1U26S": 2.14,
+    "2R89S": 6.67, "2R90S": 6.65, "2R87S": 6.65, "2R86S": 6.65,
+    "2R88S": 6.65, "5S05S": 3.40, "1U26S": 2.40,
 }
 
 FEATURES = [
