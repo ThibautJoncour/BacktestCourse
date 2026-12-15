@@ -51,11 +51,33 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-14"
+NVDA_NEWS_LAST_UPDATE = "2026-12-15"
 NVDA_NEWS_EVENTS = [
     {
+        "date": "2026-12-15",
+        "days_ahead": 1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "NVIDIA a suspendu les livraisons en Chine de quatre puces IA autorisées par les règles américaines et annulé les expéditions pilotes prévues en décembre du RTX Pro 5500, selon Reuters.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    {
         "date": "2026-12-14",
-        "days_ahead": 3,
+        "days_ahead": 2,
+        "category": "Dépenses IA / hyperscalers",
+        "headline": "Oracle a publié une croissance de 146 % de son chiffre d'affaires cloud IaaS, signé 42 milliards de dollars de nouveaux contrats d'infrastructure et maintenu son objectif de 90 à 95 milliards de dollars de capex sur l'exercice 2027.",
+        "direction": +1,
+        "risk_level": "moyen",
+        "confidence": 0.99,
+        "source": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+    },
+    {
+        "date": "2026-12-14",
+        "days_ahead": 2,
         "category": "Contrôles à l'exportation / Chine",
         "headline": "Le comité bancaire du Sénat américain programme cette semaine une audition publique du secrétaire au Commerce Howard Lutnick consacrée à la supervision des contrôles américains à l'exportation.",
         "direction": -1,
@@ -88,7 +110,7 @@ NVDA_NEWS_EVENTS = [
     },
     {
         "date": "2026-12-13",
-        "days_ahead": 2,
+        "days_ahead": 1,
         "category": "Contrôles à l'exportation / Chine",
         "headline": "Reuters place les nouvelles restrictions américaines sur l'accès chinois aux puces NVIDIA et les contre-mesures promises par Pékin parmi les enjeux du sommet du G20 et du dîner Trump-Xi prévu mardi.",
         "direction": -1,
@@ -119,28 +141,6 @@ NVDA_NEWS_EVENTS = [
         "source": "Reuters",
         "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
     },
-    {
-        "date": "2026-12-11",
-        "days_ahead": 1,
-        "category": "Marché IA",
-        "headline": "NVIDIA a rebondi de 1,4 % vendredi après sa baisse de 5,5 % jeudi, tandis que le Nasdaq a progressé de 1,1 %, signalant une stabilisation partielle du segment IA avant la prochaine séance.",
-        "direction": +1,
-        "risk_level": "faible",
-        "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146"
-    },
-    {
-        "date": "2026-12-11",
-        "days_ahead": 3,
-        "category": "Gouvernance / réglementation",
-        "headline": "L'Associated Press constate que le rebond suivant le retour de Jensen Huang s'est presque entièrement effacé, dans un contexte d'enquêtes, de risques d'amendes et de scrutin parlementaire persistant.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/65bee9c18e5ae8845b30d2b4278e6b6f"
-    },
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,8 +155,8 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 14/12/2026
-# (7 produits).
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 15/12/2026
+# (8 produits).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
 NVDA_FALLBACK_PRODUCTS = [
@@ -167,15 +167,16 @@ NVDA_FALLBACK_PRODUCTS = [
     ('2R88S', 'DE000FE6NXS2', 120, 300, '2026-12-18'),
     ('5S05S', 'DE000FG1E5G1', 120, 260, '2027-01-15'),
     ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
+    ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 14/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 15/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-14"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-15"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 6.67, "2R90S": 6.65, "2R87S": 6.65, "2R86S": 6.65,
-    "2R88S": 6.65, "5S05S": 3.40, "1U26S": 2.40,
+    "2R89S": 3.81, "2R90S": 3.81, "2R87S": 3.81, "2R86S": 3.81,
+    "2R88S": 3.80, "5S05S": 1.51, "1U26S": 1.02, "D287S": 1.51,
 }
 
 FEATURES = [
