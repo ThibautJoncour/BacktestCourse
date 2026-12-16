@@ -51,11 +51,33 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-15"
+NVDA_NEWS_LAST_UPDATE = "2026-12-16"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "days_ahead": 1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "La Chine affirme que Donald Trump a indiqué à Xi Jinping que les États-Unis étaient disposés à exporter davantage de puces informatiques vers la Chine; la Maison-Blanche n'a pas confirmé le détail de cet échange.",
+        "direction": +1,
+        "risk_level": "élevé",
+        "confidence": 0.94,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/6a3237aa5d5662e831e13795d972e7eb"
+    },
+    {
+        "date": "2026-12-16",
+        "days_ahead": 1,
+        "category": "Taux US / dollar / sentiment IA",
+        "headline": "Reuters rapporte que les doutes sur la rentabilité des dépenses IA financées par dette et les anticipations de nouvelles hausses de taux américaines ont ramené les actions mondiales à leur plus bas depuis avril, tandis que le dollar atteignait son plus haut niveau depuis mars 2025.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+    },
+    {
+        "date": "2026-12-15",
+        "days_ahead": 2,
         "category": "Contrôles à l'exportation / Chine",
         "headline": "NVIDIA a suspendu les livraisons en Chine de quatre puces IA autorisées par les règles américaines et annulé les expéditions pilotes prévues en décembre du RTX Pro 5500, selon Reuters.",
         "direction": -1,
@@ -108,39 +130,6 @@ NVDA_NEWS_EVENTS = [
         "source": "Reuters",
         "url": "https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/"
     },
-    {
-        "date": "2026-12-13",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Reuters place les nouvelles restrictions américaines sur l'accès chinois aux puces NVIDIA et les contre-mesures promises par Pékin parmi les enjeux du sommet du G20 et du dîner Trump-Xi prévu mardi.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
-    },
-    {
-        "date": "2026-12-11",
-        "days_ahead": 2,
-        "category": "Modèle économique / financement",
-        "headline": "Le passage à la location des systèmes Vera Rubin auprès de clouds régionaux peut créer des revenus récurrents et alléger leur financement, mais transfère à NVIDIA le risque de dépréciation du matériel et décale une partie des ventes immédiates.",
-        "direction": -1,
-        "risk_level": "moyen",
-        "confidence": 0.97,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
-    },
-    {
-        "date": "2026-12-12",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Reuters rapporte qu'Alice Huang a continué à diriger des activités liées à Megaspeed après son départ officiel et qu'un employé affilié proposait en Chine des B300 soumis aux contrôles américains, ce qui peut intensifier les enquêtes visant les circuits de distribution de NVIDIA.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
-    },
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,28 +144,20 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 15/12/2026
-# (8 produits).
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 16/12/2026
+# (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
 NVDA_FALLBACK_PRODUCTS = [
-    ('2R89S', 'DE000FE6NXT0', 120, 320, '2026-12-18'),
-    ('2R90S', 'DE000FE6NXU8', 120, 340, '2026-12-18'),
-    ('2R87S', 'DE000FE6NXR4', 120, 280, '2026-12-18'),
-    ('2R86S', 'DE000FE6NXQ6', 120, 260, '2026-12-18'),
-    ('2R88S', 'DE000FE6NXS2', 120, 300, '2026-12-18'),
-    ('5S05S', 'DE000FG1E5G1', 120, 260, '2027-01-15'),
-    ('1U26S', 'DE000FG3T895', 120, 260, '2027-02-19'),
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 15/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 16/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-15"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-16"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "2R89S": 3.81, "2R90S": 3.81, "2R87S": 3.81, "2R86S": 3.81,
-    "2R88S": 3.80, "5S05S": 1.51, "1U26S": 1.02, "D287S": 1.51,
+    "D287S": 1.20,
 }
 
 FEATURES = [
