@@ -51,8 +51,30 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-16"
+NVDA_NEWS_LAST_UPDATE = "2026-12-17"
 NVDA_NEWS_EVENTS = [
+    {
+        "date": "2026-12-17",
+        "days_ahead": 1,
+        "category": "Contrôles à l'exportation / gouvernance",
+        "headline": "Le comité bancaire du Sénat américain a annoncé qu'il demanderait le témoignage public de la présidente et de plusieurs administrateurs de NVIDIA sur les exportations de puces vers la Chine, avec menace de les y contraindre.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+    },
+    {
+        "date": "2026-12-16",
+        "days_ahead": 3,
+        "category": "Dépenses IA / financement",
+        "headline": "Anthropic est en discussions pour lever environ 17 milliards de dollars afin d'acheter des puces NVIDIA dans le cadre de la plateforme de financement de 500 milliards de dollars du fabricant; l'opération n'est pas encore finalisée.",
+        "direction": +1,
+        "risk_level": "élevé",
+        "confidence": 0.90,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+    },
     {
         "date": "2026-12-16",
         "days_ahead": 1,
@@ -96,17 +118,6 @@ NVDA_NEWS_EVENTS = [
         "confidence": 0.99,
         "source": "Oracle Investor Relations",
         "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
-    },
-    {
-        "date": "2026-12-14",
-        "days_ahead": 2,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Le comité bancaire du Sénat américain programme cette semaine une audition publique du secrétaire au Commerce Howard Lutnick consacrée à la supervision des contrôles américains à l'exportation.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
-        "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
     },
     {
         "date": "2026-12-14",
