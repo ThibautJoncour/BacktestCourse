@@ -51,18 +51,51 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-17"
+NVDA_NEWS_LAST_UPDATE = "2026-12-18"
 NVDA_NEWS_EVENTS = [
+    {
+        "date": "2026-12-18",
+        "days_ahead": 1,
+        "category": "HBM / réglementation des data centers",
+        "headline": "Micron a averti que les licences d'exportation, les contraintes de financement et le durcissement de la réglementation des data centers pourraient peser sur la demande à court terme, malgré la vigueur de la mémoire pour l'IA.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/"
+    },
+    {
+        "date": "2026-12-17",
+        "days_ahead": 2,
+        "category": "HBM / chaîne d'approvisionnement",
+        "headline": "Micron a publié un chiffre d'affaires trimestriel record, prévoit 68 milliards de dollars plus ou moins 1,5 milliard au trimestre suivant et indique que son HBM4 est expédié en volume pour la plateforme de son client principal.",
+        "direction": +1,
+        "risk_level": "moyen",
+        "confidence": 0.99,
+        "source": "Micron Investor Relations",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+    },
     {
         "date": "2026-12-17",
         "days_ahead": 1,
-        "category": "Contrôles à l'exportation / gouvernance",
-        "headline": "Le comité bancaire du Sénat américain a annoncé qu'il demanderait le témoignage public de la présidente et de plusieurs administrateurs de NVIDIA sur les exportations de puces vers la Chine, avec menace de les y contraindre.",
-        "direction": -1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Le secrétaire américain au Commerce a défendu NVIDIA devant le Sénat et le secrétaire au Trésor a indiqué que le plafond d'exportation vers la Chine pourrait monter au-delà du H200 à mesure que de nouvelles générations sont lancées.",
+        "direction": +1,
         "risk_level": "élevé",
         "confidence": 0.99,
         "source": "Reuters",
-        "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+        "url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+    },
+    {
+        "date": "2026-12-18",
+        "days_ahead": 2,
+        "category": "Chaîne d'approvisionnement / contrôles à l'exportation",
+        "headline": "Foxconn coopère avec les autorités taïwanaises sur le vol présumé de près de 100 puces NVIDIA qui auraient été revendues à Hong Kong et en Chine continentale.",
+        "direction": -1,
+        "risk_level": "faible",
+        "confidence": 0.97,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/bd65e26569e3bd1d78475268aed74653"
     },
     {
         "date": "2026-12-16",
@@ -108,39 +141,6 @@ NVDA_NEWS_EVENTS = [
         "source": "Reuters",
         "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
     },
-    {
-        "date": "2026-12-14",
-        "days_ahead": 2,
-        "category": "Dépenses IA / hyperscalers",
-        "headline": "Oracle a publié une croissance de 146 % de son chiffre d'affaires cloud IaaS, signé 42 milliards de dollars de nouveaux contrats d'infrastructure et maintenu son objectif de 90 à 95 milliards de dollars de capex sur l'exercice 2027.",
-        "direction": +1,
-        "risk_level": "moyen",
-        "confidence": 0.99,
-        "source": "Oracle Investor Relations",
-        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
-    },
-    {
-        "date": "2026-12-14",
-        "days_ahead": 3,
-        "category": "Dépenses IA / financement",
-        "headline": "Reuters estime que les hyperscalers ne montrent pas encore de ralentissement, mais relève des difficultés de financement et des retards opérationnels chez les acteurs plus petits de l'infrastructure IA liés à NVIDIA.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.97,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/"
-    },
-    {
-        "date": "2026-12-14",
-        "days_ahead": 5,
-        "category": "Dépenses IA / data centers",
-        "headline": "Omantel dirigera un consortium prévoyant plus de 1,5 milliard de dollars pour un data center de 150 MW à Oman conçu pour les puces Vera Rubin de NVIDIA, sous réserve d'une licence d'exportation américaine.",
-        "direction": +1,
-        "risk_level": "moyen",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/"
-    },
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,7 +155,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 16/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 18/12/2026
 # (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -163,12 +163,12 @@ NVDA_FALLBACK_PRODUCTS = [
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 16/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 18/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-16"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-18"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "D287S": 1.20,
+    "D287S": 2.11,
 }
 
 FEATURES = [
