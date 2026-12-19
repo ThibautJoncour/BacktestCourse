@@ -51,8 +51,30 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-18"
+NVDA_NEWS_LAST_UPDATE = "2026-12-19"
 NVDA_NEWS_EVENTS = [
+    {
+        "date": "2026-12-19",
+        "days_ahead": 1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Donald Trump a déclaré que les secrétaires américains au Commerce et au Trésor avaient réglé leur désaccord sur les restrictions d'exportation des puces NVIDIA vers la Chine et étaient ressortis unis de leur réunion.",
+        "direction": +1,
+        "risk_level": "élevé",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
+    },
+    {
+        "date": "2026-12-18",
+        "days_ahead": 2,
+        "category": "Gouvernance",
+        "headline": "Le conseil de NVIDIA a indiqué avoir consulté l'administration américaine, la direction, des investisseurs et des partenaires avant de rétablir Jensen Huang comme directeur général, tandis qu'un sénateur estime que des questions restent sans réponse.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/0f88bce779e2b8445cf70298d52ed21a"
+    },
     {
         "date": "2026-12-18",
         "days_ahead": 1,
@@ -119,28 +141,6 @@ NVDA_NEWS_EVENTS = [
         "source": "Associated Press",
         "url": "https://apnews.com/article/6a3237aa5d5662e831e13795d972e7eb"
     },
-    {
-        "date": "2026-12-16",
-        "days_ahead": 1,
-        "category": "Taux US / dollar / sentiment IA",
-        "headline": "Reuters rapporte que les doutes sur la rentabilité des dépenses IA financées par dette et les anticipations de nouvelles hausses de taux américaines ont ramené les actions mondiales à leur plus bas depuis avril, tandis que le dollar atteignait son plus haut niveau depuis mars 2025.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
-    },
-    {
-        "date": "2026-12-15",
-        "days_ahead": 2,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "NVIDIA a suspendu les livraisons en Chine de quatre puces IA autorisées par les règles américaines et annulé les expéditions pilotes prévues en décembre du RTX Pro 5500, selon Reuters.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-    },
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,7 +155,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 18/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 19/12/2026
 # (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -163,12 +163,12 @@ NVDA_FALLBACK_PRODUCTS = [
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 18/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 19/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-18"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-19"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "D287S": 2.11,
+    "D287S": 2.38,
 }
 
 FEATURES = [
