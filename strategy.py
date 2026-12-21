@@ -51,8 +51,19 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-19"
+NVDA_NEWS_LAST_UPDATE = "2026-12-21"
 NVDA_NEWS_EVENTS = [
+    {
+        "date": "2026-12-20",
+        "days_ahead": 1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "Le Sénat américain a adopté à l'unanimité un ensemble de mesures donnant davantage de contrôle au Congrès sur les exportations de puces avancées, imposant leur traçage et renforçant les restrictions coordonnées avec les alliés; la Chambre doit encore examiner le texte.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+    },
     {
         "date": "2026-12-19",
         "days_ahead": 1,
@@ -130,17 +141,6 @@ NVDA_NEWS_EVENTS = [
         "source": "Reuters",
         "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
     },
-    {
-        "date": "2026-12-16",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "La Chine affirme que Donald Trump a indiqué à Xi Jinping que les États-Unis étaient disposés à exporter davantage de puces informatiques vers la Chine; la Maison-Blanche n'a pas confirmé le détail de cet échange.",
-        "direction": +1,
-        "risk_level": "élevé",
-        "confidence": 0.94,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/6a3237aa5d5662e831e13795d972e7eb"
-    },
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,7 +155,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 19/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 21/12/2026
 # (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -163,12 +163,12 @@ NVDA_FALLBACK_PRODUCTS = [
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 19/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 21/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-19"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-21"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "D287S": 2.38,
+    "D287S": 2.58,
 }
 
 FEATURES = [
