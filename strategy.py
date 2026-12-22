@@ -51,18 +51,51 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-21"
+NVDA_NEWS_LAST_UPDATE = "2026-12-22"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-20",
+        "date": "2026-12-22",
         "days_ahead": 1,
         "category": "Contrôles à l'exportation / Chine",
-        "headline": "Le Sénat américain a adopté à l'unanimité un ensemble de mesures donnant davantage de contrôle au Congrès sur les exportations de puces avancées, imposant leur traçage et renforçant les restrictions coordonnées avec les alliés; la Chambre doit encore examiner le texte.",
+        "headline": "Le ministère chinois du Commerce a menacé de prendre des contre-mesures si les États-Unis poursuivent l'application du texte adopté par le Congrès, qui renforce les contrôles sur les puces et la puissance de calcul avancées.",
         "direction": -1,
         "risk_level": "élevé",
         "confidence": 0.99,
+        "source": "Ministère chinois du Commerce",
+        "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+    },
+    {
+        "date": "2026-12-22",
+        "days_ahead": 2,
+        "category": "Concurrence / Chine",
+        "headline": "Intel a obtenu auprès de ByteDance, Alibaba et Tencent des engagements d'achat portant sur plus de deux millions de puces Crescent Island, sans commandes fermes à ce stade, en profitant de la suspension de plusieurs livraisons NVIDIA vers la Chine.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.96,
         "source": "Reuters",
-        "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+        "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+    },
+    {
+        "date": "2026-12-22",
+        "days_ahead": 1,
+        "category": "Taux US / dollar",
+        "headline": "Le dollar reste proche d'un plus haut de plus de 21 mois, le rendement du Treasury à 10 ans se situe autour de 5,02 % et l'indice PCE américain, déterminant pour les anticipations de taux, est attendu le 23 décembre.",
+        "direction": -1,
+        "risk_level": "moyen",
+        "confidence": 0.98,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+    },
+    {
+        "date": "2026-12-21",
+        "days_ahead": 1,
+        "category": "Contrôles à l'exportation / Chine",
+        "headline": "La Chambre américaine a adopté par 331 voix contre zéro le texte déjà approuvé à l'unanimité par le Sénat; il impose notamment le traçage des puces exportées, renforce les sanctions et attend désormais la signature présidentielle.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.99,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7"
     },
     {
         "date": "2026-12-19",
@@ -108,39 +141,6 @@ NVDA_NEWS_EVENTS = [
         "source": "Micron Investor Relations",
         "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
     },
-    {
-        "date": "2026-12-17",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Le secrétaire américain au Commerce a défendu NVIDIA devant le Sénat et le secrétaire au Trésor a indiqué que le plafond d'exportation vers la Chine pourrait monter au-delà du H200 à mesure que de nouvelles générations sont lancées.",
-        "direction": +1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
-    },
-    {
-        "date": "2026-12-18",
-        "days_ahead": 2,
-        "category": "Chaîne d'approvisionnement / contrôles à l'exportation",
-        "headline": "Foxconn coopère avec les autorités taïwanaises sur le vol présumé de près de 100 puces NVIDIA qui auraient été revendues à Hong Kong et en Chine continentale.",
-        "direction": -1,
-        "risk_level": "faible",
-        "confidence": 0.97,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/bd65e26569e3bd1d78475268aed74653"
-    },
-    {
-        "date": "2026-12-16",
-        "days_ahead": 3,
-        "category": "Dépenses IA / financement",
-        "headline": "Anthropic est en discussions pour lever environ 17 milliards de dollars afin d'acheter des puces NVIDIA dans le cadre de la plateforme de financement de 500 milliards de dollars du fabricant; l'opération n'est pas encore finalisée.",
-        "direction": +1,
-        "risk_level": "élevé",
-        "confidence": 0.90,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
-    },
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,7 +155,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 21/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 22/12/2026
 # (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -163,12 +163,12 @@ NVDA_FALLBACK_PRODUCTS = [
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 21/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 22/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-21"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-22"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "D287S": 2.58,
+    "D287S": 2.81,
 }
 
 FEATURES = [
