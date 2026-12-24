@@ -51,96 +51,41 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-22"
+NVDA_NEWS_LAST_UPDATE = "2026-12-24"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-22",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Le ministère chinois du Commerce a menacé de prendre des contre-mesures si les États-Unis poursuivent l'application du texte adopté par le Congrès, qui renforce les contrôles sur les puces et la puissance de calcul avancées.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Ministère chinois du Commerce",
-        "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
-    },
-    {
-        "date": "2026-12-22",
+        "date": "2026-12-24",
         "days_ahead": 2,
-        "category": "Concurrence / Chine",
-        "headline": "Intel a obtenu auprès de ByteDance, Alibaba et Tencent des engagements d'achat portant sur plus de deux millions de puces Crescent Island, sans commandes fermes à ce stade, en profitant de la suspension de plusieurs livraisons NVIDIA vers la Chine.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.96,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
-    },
-    {
-        "date": "2026-12-22",
-        "days_ahead": 1,
-        "category": "Taux US / dollar",
-        "headline": "Le dollar reste proche d'un plus haut de plus de 21 mois, le rendement du Treasury à 10 ans se situe autour de 5,02 % et l'indice PCE américain, déterminant pour les anticipations de taux, est attendu le 23 décembre.",
+        "category": "Conformité / Singapour",
+        "headline": "Singapour prévoit de poursuivre Megaspeed, fournisseur cloud visé par une enquête sur le détournement présumé de serveurs équipés de puces NVIDIA.",
         "direction": -1,
         "risk_level": "moyen",
-        "confidence": 0.98,
+        "confidence": 0.85,
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+        "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
     },
     {
-        "date": "2026-12-21",
+        "date": "2026-12-24",
         "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "La Chambre américaine a adopté par 331 voix contre zéro le texte déjà approuvé à l'unanimité par le Sénat; il impose notamment le traçage des puces exportées, renforce les sanctions et attend désormais la signature présidentielle.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7"
-    },
-    {
-        "date": "2026-12-19",
-        "days_ahead": 1,
-        "category": "Contrôles à l'exportation / Chine",
-        "headline": "Donald Trump a déclaré que les secrétaires américains au Commerce et au Trésor avaient réglé leur désaccord sur les restrictions d'exportation des puces NVIDIA vers la Chine et étaient ressortis unis de leur réunion.",
-        "direction": +1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
-    },
-    {
-        "date": "2026-12-18",
-        "days_ahead": 2,
-        "category": "Gouvernance",
-        "headline": "Le conseil de NVIDIA a indiqué avoir consulté l'administration américaine, la direction, des investisseurs et des partenaires avant de rétablir Jensen Huang comme directeur général, tandis qu'un sénateur estime que des questions restent sans réponse.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.99,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/0f88bce779e2b8445cf70298d52ed21a"
-    },
-    {
-        "date": "2026-12-18",
-        "days_ahead": 1,
-        "category": "HBM / réglementation des data centers",
-        "headline": "Micron a averti que les licences d'exportation, les contraintes de financement et le durcissement de la réglementation des data centers pourraient peser sur la demande à court terme, malgré la vigueur de la mémoire pour l'IA.",
-        "direction": -1,
-        "risk_level": "élevé",
-        "confidence": 0.98,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/"
-    },
-    {
-        "date": "2026-12-17",
-        "days_ahead": 2,
-        "category": "HBM / chaîne d'approvisionnement",
-        "headline": "Micron a publié un chiffre d'affaires trimestriel record, prévoit 68 milliards de dollars plus ou moins 1,5 milliard au trimestre suivant et indique que son HBM4 est expédié en volume pour la plateforme de son client principal.",
-        "direction": +1,
+        "category": "Commerce États-Unis / Chine",
+        "headline": "Washington et Pékin prolongent de six mois leur trêve tarifaire.",
+        "direction": 1,
         "risk_level": "moyen",
-        "confidence": 0.99,
-        "source": "Micron Investor Relations",
-        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+        "confidence": 0.9,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
     },
+    {
+        "date": "2026-12-23",
+        "days_ahead": 1,
+        "category": "Contrôles à l’exportation",
+        "headline": "Le texte américain en attente de décision présidentielle prévoit un suivi des puces et un contrôle accru du Congrès sur les exportations vers la Chine.",
+        "direction": -1,
+        "risk_level": "élevé",
+        "confidence": 0.86,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+    }
 ]
 # END AUTO-UPDATED NVDA NEWS
 
@@ -155,7 +100,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 22/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 24/12/2026
 # (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -163,12 +108,12 @@ NVDA_FALLBACK_PRODUCTS = [
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 22/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 24/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-22"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-24"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "D287S": 2.81,
+    "D287S": 2.78,
 }
 
 FEATURES = [
