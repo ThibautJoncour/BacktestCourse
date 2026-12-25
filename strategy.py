@@ -51,40 +51,18 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-24"
+NVDA_NEWS_LAST_UPDATE = "2026-12-25"
 NVDA_NEWS_EVENTS = [
     {
         "date": "2026-12-24",
-        "days_ahead": 2,
-        "category": "Conformité / Singapour",
-        "headline": "Singapour prévoit de poursuivre Megaspeed, fournisseur cloud visé par une enquête sur le détournement présumé de serveurs équipés de puces NVIDIA.",
-        "direction": -1,
-        "risk_level": "moyen",
-        "confidence": 0.85,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
-    },
-    {
-        "date": "2026-12-24",
         "days_ahead": 1,
-        "category": "Commerce États-Unis / Chine",
-        "headline": "Washington et Pékin prolongent de six mois leur trêve tarifaire.",
-        "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.9,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
-    },
-    {
-        "date": "2026-12-23",
-        "days_ahead": 1,
-        "category": "Contrôles à l’exportation",
-        "headline": "Le texte américain en attente de décision présidentielle prévoit un suivi des puces et un contrôle accru du Congrès sur les exportations vers la Chine.",
+        "category": "Contrôles à l’exportation / Chine",
+        "headline": "Donald Trump annonce son intention de signer le texte restreignant l’accès chinois aux puces d’IA avancées américaines. L’ambassade de Chine à Washington annonce que Pékin prendra des contre-mesures si le processus se poursuit.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.86,
+        "confidence": 0.9,
         "source": "Reuters",
-        "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+        "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
     }
 ]
 # END AUTO-UPDATED NVDA NEWS
