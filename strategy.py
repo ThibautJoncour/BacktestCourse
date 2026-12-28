@@ -51,18 +51,40 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-25"
+NVDA_NEWS_LAST_UPDATE = "2026-12-28"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2026-12-24",
+        "date": "2026-12-27",
         "days_ahead": 1,
-        "category": "Contrôles à l’exportation / Chine",
-        "headline": "Donald Trump annonce son intention de signer le texte restreignant l’accès chinois aux puces d’IA avancées américaines. L’ambassade de Chine à Washington annonce que Pékin prendra des contre-mesures si le processus se poursuit.",
+        "category": "Exportations / Chine",
+        "headline": "Donald Trump déclare qu’il laissera le texte limitant l’accès chinois aux puces avancées devenir loi sans sa signature.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.9,
+        "confidence": 0.95,
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+    },
+    {
+        "date": "2026-12-28",
+        "days_ahead": 2,
+        "category": "Conformité / Singapour",
+        "headline": "Megaspeed International fait face à deux chefs d’accusation à Singapour pour un transfert illégal présumé de serveurs équipés de puces NVIDIA.",
+        "direction": -1,
+        "risk_level": "moyen",
+        "confidence": 0.85,
+        "source": "Singapore Police Force",
+        "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+    },
+    {
+        "date": "2026-12-28",
+        "days_ahead": 1,
+        "category": "Dollar",
+        "headline": "Le dollar progresse face aux devises sensibles au risque sur fond de tensions autour des exportations de puces et de frappes américaines à Cuba.",
+        "direction": -1,
+        "risk_level": "faible",
+        "confidence": 0.65,
         "source": "Reuters",
-        "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/"
     }
 ]
 # END AUTO-UPDATED NVDA NEWS
@@ -78,7 +100,7 @@ NVDA_SG_TIMEOUT = 15
 # Anciennes observations de prix conservées pour audit historique uniquement.
 # Ne jamais les injecter dans Prix_marche : une cotation périmée fausse l'edge.
 
-# Catalogue de secours synchronisé avec la page publique SG Bourse le 24/12/2026
+# Catalogue de secours synchronisé avec la page publique SG Bourse le 28/12/2026
 # (1 produit).
 # Utilisé uniquement lorsque le HTML retourné à requests ne contient pas le tableau
 # (le site SG charge parfois les lignes côté navigateur via JavaScript).
@@ -86,12 +108,12 @@ NVDA_FALLBACK_PRODUCTS = [
     ('D287S', 'DE000FH121G8', 110, 170, '2027-04-16'),
 ]
 
-# Prix d'achat affichés sur la page publique SG Bourse le 24/12/2026.
+# Prix d'achat affichés sur la page publique SG Bourse le 28/12/2026.
 # Historique NON LIVE, conservé pour audit uniquement : le fallback de
 # fetch_nvda_stability_products() NE les affiche PAS en Prix_marche.
-NVDA_FALLBACK_PRICE_ASOF = "2026-12-24"
+NVDA_FALLBACK_PRICE_ASOF = "2026-12-28"
 NVDA_FALLBACK_MARKET_PRICES = {
-    "D287S": 2.78,
+    "D287S": 2.97,
 }
 
 FEATURES = [
