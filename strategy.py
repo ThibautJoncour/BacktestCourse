@@ -51,18 +51,18 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2026-12-30"
+NVDA_NEWS_LAST_UPDATE = "2026-12-31"
 NVDA_NEWS_EVENTS = [
     {
         "date": "2026-12-30",
         "days_ahead": 3,
         "category": "Taux US",
-        "headline": "Avant le compte rendu de la Fed, les marchés monétaires anticipent au moins deux hausses de taux en 2027.",
+        "headline": "Selon le compte rendu du FOMC, presque tous les participants jugent de nouvelles hausses de taux probablement appropriées dans leur scénario central.",
         "direction": -1,
         "risk_level": "moyen",
-        "confidence": 0.72,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+        "confidence": 0.78,
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
     }
 ]
 # END AUTO-UPDATED NVDA NEWS
