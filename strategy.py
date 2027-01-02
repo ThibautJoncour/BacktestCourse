@@ -51,29 +51,18 @@ NVDA_INTRADAY_RV_CACHE = Path(__file__).with_name("nvda_15m_rv.csv")
 # BEGIN AUTO-UPDATED NVDA NEWS
 # Faits datés et sourcés, réévalués quotidiennement par l'automatisation.
 # direction : +1 = favorable à NVDA ; -1 = défavorable à NVDA.
-NVDA_NEWS_LAST_UPDATE = "2027-01-01"
+NVDA_NEWS_LAST_UPDATE = "2027-01-02"
 NVDA_NEWS_EVENTS = [
     {
-        "date": "2027-01-01",
-        "days_ahead": 2,
+        "date": "2027-01-02",
+        "days_ahead": 1,
         "category": "Exportations et Chine",
-        "headline": "Donald Trump a indiqué qu’il laisserait le texte renforçant les contrôles américains sur les puces avancées vers la Chine devenir loi sans le signer.",
+        "headline": "Le texte américain renforçant les restrictions sur l’accès chinois aux puces avancées est devenu loi sans signature présidentielle et prévoit un suivi des puces contre la contrebande.",
         "direction": -1,
         "risk_level": "élevé",
-        "confidence": 0.82,
+        "confidence": 0.83,
         "source": "Reuters",
         "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
-    },
-    {
-        "date": "2027-01-01",
-        "days_ahead": 3,
-        "category": "Demande IA",
-        "headline": "Les exportations sud-coréennes de semi-conducteurs ont atteint un record mensuel en décembre, soutenues par les infrastructures IA et le restockage.",
-        "direction": 1,
-        "risk_level": "moyen",
-        "confidence": 0.65,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
     }
 ]
 # END AUTO-UPDATED NVDA NEWS
